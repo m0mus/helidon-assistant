@@ -1,0 +1,6 @@
+helidon.oci:
+  authentication-method: "auto"
+  allowed-authentication-methods: ["config", "config-file" ]
+  authentication:
+    config-file:
+      profile: "HELIDON+DEV"
